@@ -1,19 +1,30 @@
 <!DOCTYPE html>
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Play</title><link rel="stylesheet" href="style.css"></head>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Play</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
 <body>
-<nav class="top"><a href="index.html">← Home</a></nav>
-<h1>Play the Game</h1>
-<p>Export your Unity project as <b>WebGL</b>. Copy the exported files into the <code>Build/</code> and <code>TemplateData/</code> folders beside this page, then replace the placeholder iframe below with Unity's generated loader snippet (or use Unity's default index inside a subfolder and iframe it).</p>
-<div class="game-frame">
-<iframe src="game/index.html" title="Unity Game"></iframe>
-</div>
-<h2>Player Reviews</h2>
-<form id="f">
-<input id="n" placeholder="Name"><br>
-<textarea id="r" placeholder="Write a review"></textarea><br>
-<button>Post Review</button>
-</form>
-<div id="reviews"></div>
-<script src="script.js"></script>
-</body></html>
+    <nav class="top"><a href="index.html">← Home</a></nav>
+    <h1>Play the Game</h1>
+    <p>Export your Unity project as <b>WebGL</b>. Copy the exported files into the <code>Build/</code> and
+        <code>TemplateData/</code> folders beside this page, then replace the placeholder iframe below with Unity's
+        generated loader snippet (or use Unity's default index inside a subfolder and iframe it).</p>
+    <div class="game-frame">
+        <iframe src="game/index.html" title="Unity Game"></iframe>
+    </div>
+    <h2>Player Reviews</h2>
+    <form id="f">
+        <input id="n" placeholder="Name"><br>
+        <textarea id="r" placeholder="Write a review"></textarea><br>
+        <button>Post Review</button>
+    </form>
+    <div id="reviews"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
