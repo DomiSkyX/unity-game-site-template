@@ -1,0 +1,15 @@
+body{margin:0;font-family:Arial,sans-serif;background:#0f172a;color:#fff}
+.hero{min-height:70vh;background:linear-gradient(135deg,#312e81,#0ea5e9);padding:20px}
+nav,.top{display:flex;justify-content:space-between;align-items:center}
+.hero-content{max-width:700px;margin:12vh auto;text-align:center}
+.btn{background:#22c55e;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none}
+.big{font-size:1.2em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:40px}
+.card{background:#1e293b;padding:20px;border-radius:12px}
+.game-frame{max-width:1200px;height:700px;margin:auto;border:2px solid #334155}
+iframe{width:100%;height:100%;border:0}
+input,textarea{width:100%;max-width:600px;padding:10px;margin:6px;background:#1e293b;color:#fff;border:1px solid #475569}
+button{padding:10px 16px}
+#reviews{max-width:700px}
+.review{background:#1e293b;margin:10px 0;padding:10px;border-radius:8px}
+footer{text-align:center;padding:20px;color:#cbd5e1}
