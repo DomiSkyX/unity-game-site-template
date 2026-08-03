@@ -800,3 +800,207 @@ footer a {
     text-decoration: none;
 
 }
+
+.game-toolbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 28px;
+
+margin-bottom:18px;
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(25px);
+
+border-radius:20px;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.toolbar-left{
+
+display:flex;
+align-items:center;
+gap:15px;
+
+}
+
+.version{
+
+background:#7b61ff;
+
+padding:6px 12px;
+
+border-radius:999px;
+
+font-size:13px;
+
+}
+
+.toolbar-right{
+
+display:flex;
+align-items:center;
+gap:15px;
+
+}
+
+.online{
+
+color:#61ff9d;
+
+font-weight:bold;
+
+}
+
+.game-container{
+
+padding:18px;
+
+border-radius:30px;
+
+background:linear-gradient(180deg,#1b2030,#0d1118);
+
+box-shadow:
+0 40px 100px rgba(0,0,0,.6),
+0 0 40px rgba(0,255,255,.15);
+
+}
+
+
+
+.game-container iframe{
+
+width:100%;
+
+aspect-ratio:16/9;
+
+border:none;
+
+border-radius:18px;
+
+background:black;
+
+}
+
+.game-container{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.loading-screen{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    background:#090b12;
+
+    z-index:100;
+
+    transition:.5s;
+
+}
+
+.loading-screen.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+.spinner{
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    border:6px solid rgba(255,255,255,.15);
+
+    border-top-color:#68f0ff;
+
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+.loading-screen h2{
+
+    font-size:2rem;
+
+}
+
+.loading-screen p{
+
+    color:#9ca7c7;
+
+}
+
+#fullscreenBtn{
+
+    background:linear-gradient(135deg,#7b61ff,#00d9ff);
+
+    color:white;
+
+    border:none;
+
+    padding:14px 24px;
+
+    border-radius:14px;
+
+    font-family:inherit;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 12px 30px rgba(0,255,255,.25);
+
+}
+
+#fullscreenBtn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 20px 40px rgba(0,255,255,.45);
+
+}
+
+#fullscreenBtn:active{
+
+    transform:scale(.96);
+
+}
