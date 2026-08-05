@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Play Nova</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="background"></div>
+    <div class="noise"></div>
+
+    <nav>
+
+        <div class="logo">
+            🎮 NOVA
+        </div>
+
+        <div class="links">
+
+            <a href="index.html">Home</a>
+            <a href="#community-reviews">Reviews</a>
+
+            <a class="play-button" href="#">
+                Playing Now
+            </a>
+
+        </div>
+
+    </nav>
+
+    <section>
+
+        <div class="game-toolbar">
+
+            <div class="toolbar-left">
+
+                <h2>Nova</h2>
+
+                <span class="version">
+                    v1.1.0
+                </span>
+
+            </div>
+
+            <div class="toolbar-right">
+
+                <span class="online">
+                    🟢 Online
+                </span>
+
+                <button id="fullscreenBtn">
+                    ⛶ Fullscreen
+                </button>
+
+            </div>
+
+        </div>
+
+    <div class="game-container">
+
+        <div id="unity-container">
+
+            <canvas id="unity-canvas"></canvas>
+
+            <div id="unity-loading-bar">
+
+                <div class="spinner"></div>
+
+                <h2>Loading Game...</h2>
+
+                <div class="unity-progress">
+
+                    <div id="unity-progress-bar-full"></div>
+
+                </div>
+
+                <p id="loading-percent">
+                    0%
+                </p>
+
+            </div>
+
+            <div id="unity-warning"></div>
+
+        </div>
+
+    </div>
+
+    </section>
+
+    <section class="game-details">
+
+        <div class="detail">
+            <h3>🎮 Genre</h3>
+            <p>Adventure • Action</p>
+        </div>
+
+        <div class="detail">
+            <h3>⏱ Playtime</h3>
+            <p>8–15 Hours</p>
+        </div>
+
+        <div class="detail">
+            <h3>💻 Platform</h3>
+            <p>Windows • Mac • Browser</p>
+        </div>
+
+        <div class="detail">
+            <h3>🌎 Multiplayer</h3>
+            <p>Coming Soon</p>
+        </div>
+
+    </section>
+
+    <section id="community-reviews">
+
+        <div class="reviews-header">
+
+            <h2>Community Reviews</h2>
+
+            <p>
+                Share your experience with other players.
+            </p>
+
+        </div>
+
+        <div class="review-box">
+
+            <form id="f">
+
+                <input
+                    id="n"
+                    placeholder="Your Name"
+                    autocomplete="off">
+
+                <textarea
+                    id="r"
+                    placeholder="Write your review..."
+                    required></textarea>
+
+                <button type="submit">
+                    Post Review
+                </button>
+
+            </form>
+
+        </div>
+
+        <div
+            id="review-list"
+            class="review-grid">
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+            Built with ❤️ using Unity
+        </p>
+
+        <a href="index.html">
+            ← Back to Homepage
+        </a>
+
+    </footer>
+
+    <script src="unity.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
